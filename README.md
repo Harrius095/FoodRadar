@@ -24,7 +24,10 @@ Sistema de recomendación de restaurantes cercanos en Ensenada basado en Intelig
 3. Configurar el bot de Telegram:
    - Habla con `@BotFather` en Telegram y crea un bot con `/newbot`.
    - Copia el token que te entregue.
-   - Abre `bot.py` y pega tu token en la variable `TOKEN_BOT`.
+   - Configura la variable de entorno `TELEGRAM_BOT_TOKEN` con ese token. En PowerShell:
+     ```powershell
+     $env:TELEGRAM_BOT_TOKEN="tu-token"
+     ```
 
 4. Iniciar el bot:
    ```bash

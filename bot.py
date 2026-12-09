@@ -193,10 +193,10 @@ async def cancelar(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
 # --- FUNCIÓN PRINCIPAL ---
 def main():
-    if TOKEN_BOT == "PEGA_AQUI_TU_TOKEN_DE_TELEGRAM":
+    if not TOKEN_BOT:
         print("\n" + "=" * 65)
-        print("¡ATENCIÓN! Debes colocar tu token de Telegram en bot.py")
-        print("Obtén uno hablando con @BotFather en Telegram.")
+        print("¡ATENCIÓN! Configura la variable TELEGRAM_BOT_TOKEN.")
+        print("Obtén un token hablando con @BotFather en Telegram.")
         print("=" * 65 + "\n")
         return
 

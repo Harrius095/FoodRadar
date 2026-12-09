@@ -1,0 +1,176 @@
+id,nombre,tipo_comida,latitud,longitud,precio,calificacion,direccion,horario
+1,La Guerrerense,Mariscos,31.859664,-116.627258,2,4.8,Av. Adolfo López Mateos 917,10:30 - 17:00
+2,Tacos El Fénix,Tacos,31.860121,-116.623451,1,4.7,Calle Quinta y Espinoza,08:00 - 15:30
+3,Taquería El Trailero,Tacos,31.838421,-116.598214,1,4.6,Carretera Transpeninsular km 112,08:00 - 02:00
+4,Manzanilla,Mariscos,31.854215,-116.618952,3,4.9,Teniente Azueta 139 Zona Centro,13:00 - 23:00
+5,Cervecería Wendlandt Sauzal,Hamburguesas,31.892415,-116.695321,2,4.7,Calle 10 385 El Sauzal,16:00 - 23:00
+6,El Corralito Hamburguesas,Hamburguesas,31.864512,-116.615412,1,4.5,Av. Ruiz 450 Zona Centro,12:00 - 22:00
+7,Hussong's Cantina,Mexicana,31.86241,-116.625841,1,4.6,Av. Ruiz 113 Zona Centro,11:00 - 02:00
+8,Pizzas Los Arcos,Pizza,31.858412,-116.602145,2,4.4,Av. Reforma 1420,12:00 - 22:30
+9,Sushi Ken Ensenada,Japonesa,31.867124,-116.614521,2,4.5,Calle Cuarta 890,13:00 - 21:30
+10,Tacos Corona,Tacos,31.861125,-116.619852,1,4.4,Calle Sexta y Obregón,07:30 - 15:00
+11,Mariscos Bahía de Ensenada,Mariscos,31.857125,-116.624125,2,4.6,Av. Riveroll 110,09:00 - 18:00
+12,Boules,Mexicana,31.853145,-116.621452,3,4.7,Calle Delante 241,14:00 - 23:00
+13,Barbarella Café & Bistro,Cafetería,31.862951,-116.623145,2,4.6,Av. Ryerson 345,08:00 - 20:00
+14,Tortas El Profe,Mexicana,31.863124,-116.618451,1,4.5,Calle Tercera 540,09:00 - 18:00
+15,Sabor a Mí Pizzería Artesanal,Pizza,31.870125,-116.628412,2,4.6,Av. México 120,13:00 - 22:00
+16,Asadero El Bronco,Tacos,31.845124,-116.604125,1,4.3,Av. Reforma 2200,08:00 - 23:00
+17,Muelle 3,Mariscos,31.856142,-116.625412,3,4.8,Paseo de la Marina s/n,12:00 - 19:00
+18,Cafelix Centro,Cafetería,31.864125,-116.626145,1,4.5,Av. Ruiz 560,07:00 - 21:00
+19,Burger Lounge Ensenada,Hamburguesas,31.868451,-116.620145,2,4.4,Calle Novena 320,13:00 - 22:00
+20,Sakura Sushi & Ramen,Japonesa,31.859124,-116.608412,2,4.5,Blvd. Ramírez Méndez 410,13:00 - 22:00
+21,"TACOS DE MARISCOS ""LOS JARDINES""",Tacos,31.860036,-116.618291,1,4.8,LOPEZ MATEOS Y PRIMERA 1277,10:00 - 22:00
+22,OXXO,Mexicana,31.874145,-116.609136,1,4.2,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+23,Sushi Bar,Japonesa,31.869681,-116.645901,3,4.2,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+24,Tacos Los de Arrachera,Tacos,31.853769,-116.616319,1,4.8,Bulevar Costero Gral. Lázaro Cárdenas,10:00 - 22:00
+25,Hacienda El Charro,Mexicana,31.864216,-116.628647,1,4.1,Calle Primera 45,10:00 - 22:00
+26,Hijos del Sushi,Japonesa,31.858456,-116.605948,2,4.1,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+27,Papas&Beer,Mexicana,31.864931,-116.628985,1,4.6,Calle Primera,10:00 - 22:00
+28,Cafetería CICESE,Cafetería,31.868993,-116.667505,1,4.5,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+29,Armenian Kebab,Mexicana,31.832125,-116.607928,1,4.3,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+30,La Cochinita,Mexicana,31.893861,-116.696223,1,4.2,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+31,El Redil,Mexicana,31.901115,-116.691046,1,4.5,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+32,Subway,Mexicana,31.866104,-116.659511,1,4.6,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+33,Mariscos El Gordito,Mariscos,31.863856,-116.6297,2,4.8,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+34,Carl's Jr.,Hamburguesas,31.854064,-116.604953,1,4.2,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+35,La Stella,Mexicana,31.89369,-116.695906,1,4.4,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+36,Planta Baja,Mexicana,31.889196,-116.691896,1,4.3,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+37,Pasillo Central,Mexicana,31.865728,-116.627724,1,4.3,"Zona Urbana, Ensenada, B.C.",13:00-20:00
+38,Tio Papas,Hamburguesas,31.858853,-116.615915,2,4.9,Ave Lopez Mateos,10:00 - 22:00
+39,Baja Salads,Mexicana,31.8192,-116.599846,1,4.2,macroplaza,24/7
+40,Cafe Italia,Cafetería,31.861725,-116.627509,2,4.9,La Marina,Mo-Su 14:00-09:00
+41,Tortas Burritos y Empanadas,Mexicana,31.863014,-116.628777,1,4.2,Calle Virgilio Uribe,10:00 - 22:00
+42,Taqueria Birria,Tacos,31.864186,-116.624478,1,4.8,Macheros,10:00 - 22:00
+43,Asadero Choritaco,Tacos,31.867461,-116.622956,1,4.4,Miramar,Mo-Su 10:00-22:00
+44,Birrieria Lucy,Mexicana,31.867712,-116.622948,1,4.4,Calle Sexta,Mo-Su 10:00-22:00
+45,Loncheria Mago,Mexicana,31.867851,-116.623302,1,4.5,Calle Sexta,Mo-Su 10:00-22:00
+46,Yeyos Raspados y mas,Mexicana,31.869944,-116.624677,1,4.2,Ave. Ruiz,Mo-Su 10:00-22:00
+47,Bocadillos todo para llevar,Mexicana,31.871153,-116.623859,1,4.8,Ave. Ruiz,Mo-Su 10:00-22:00
+48,Bisonte,Mexicana,31.861531,-116.624535,1,4.3,Riverroll,10:00 - 22:00
+49,Cafe Tomas,Cafetería,31.859948,-116.631779,1,4.3,Teniente Zasueta,Mo-Sa
+50,Mercado Negro,Mariscos,31.862285,-116.628499,3,4.4,Blvd. Lazaro Cardenas,24/7
+51,Tortas Tere,Mexicana,31.867568,-116.622899,1,4.6,Calle Sexta,Mo-Su 10:00-22:00
+52,Loncheria Lupita,Mexicana,31.867778,-116.623147,1,4.9,Calle Sexta,Mo-Su 10:00-22:00
+53,El Buen Cafe,Cafetería,31.870462,-116.624448,2,4.3,Ave. Ruiz,Mo-Su 10:00-22:00
+54,Munchister Que se te Antoja,Mexicana,31.868256,-116.628627,1,4.9,Ave. Moctezuma,Mo-Su 12:00-22:00
+55,Restaurant Las Cazuelitas,Mexicana,31.862381,-116.627302,1,4.6,Blvd. Lazaro Cardenas,10:00 - 22:00
+56,Fonda la Guera,Mexicana,31.864285,-116.624423,1,4.4,Macheros,10:00 - 22:00
+57,Cafe Cafe,Cafetería,31.870438,-116.626779,1,4.1,Calle Septima,Mo-Su 10:00-21:00
+58,Chiltepinos,Hamburguesas,31.819239,-116.599625,2,4.3,macroplaza,24/7
+59,Pollo Feliz,Mexicana,31.863514,-116.624948,1,4.1,Calle Segunda,24/7
+60,Taqueria y Birrieria Tijuana,Tacos,31.866091,-116.623474,1,4.5,Macheros,Mo-Su 10:00-22:00
+61,Tortas Fuentes,Mexicana,31.866544,-116.62343,1,4.2,Macheros,Mo-Su 07:00-17:00
+62,Pizzas Express,Pizza,31.867046,-116.623172,2,4.6,Miramar,Mo-Su 10:00-21:00
+63,Restaurant Manzanilla,Mexicana,31.859085,-116.63301,1,4.6,Teniente Zasueta,24/7
+64,Taqueria Las Mulitas,Tacos,31.862281,-116.628665,1,4.7,Blvd. Lazaro Cardenas,24/7
+65,Tortas del Parque,Mexicana,31.869834,-116.626877,1,4.8,Moctezuma,Mo-Su 06:00-20:00
+66,Jugos Sonora Moctezuma,Mexicana,31.869097,-116.626329,1,4.2,Ave. Alvaro Obregon,10:00 - 22:00
+67,Carnes en su Jugo,Mexicana,31.891372,-116.694017,1,4.5,Carretera Ensenada Tijuana,24/7
+68,El Salon de Dulce,Mexicana,31.869813,-116.624767,1,4.3,Ave. Ruiz,Mo-Su 07:00-16:00
+69,Pizzas Break,Pizza,31.871288,-116.62378,1,4.9,Ave. Ruiz,Mo-Su 12:00-22:00
+70,Tortas Reynas,Mexicana,31.871789,-116.623485,1,4.1,Calle Novena,Mo-Su 10:00-22:00
+71,Metropizza,Pizza,31.874291,-116.627712,1,4.5,Calle Decima,Mo-Su 12:00-22:00
+72,Pizzas Shop,Pizza,31.873203,-116.628475,1,4.7,Ave. 20 de Noviembre,Mo-Su 12:00-22:00
+73,Carnes Asadas El Charro,Mexicana,31.870166,-116.622946,1,4.2,Ave. Gastelum,Mo-Su 10:00-22:00
+74,Pizza Nonna,Pizza,31.871679,-116.627915,1,4.2,Ryerson,Mo-Su 10:00-22:00
+75,Katana Sushi Bento,Japonesa,31.869101,-116.627778,3,4.7,Ave. Moctezuma,Mo-Su 01:00-22:00
+76,Coffe Monster Taste the Roar,Cafetería,31.868031,-116.628902,1,4.6,Ave. Moctezuma,Mo-Sa 08:00-17:00
+77,Restaurant Boules,Pizza,31.869683,-116.627984,1,4.4,Calle Sexta,Mo-Su 14:00-22:00
+78,Restaurant La Holandesa,Mexicana,31.893688,-116.696153,1,4.9,Carretera Ensenada Tijuana,Mo-Su 10:00-22:00
+79,Dogos Burgher,Hamburguesas,31.890584,-116.692308,2,4.2,Carretera Tijuana-Ensenada,Mo-Su 10:00-00:00
+80,Jugos Sonora 11,Mexicana,31.872562,-116.619054,1,4.7,Calle Once,Mo-Su 06:00-16:00
+81,Asadero El Cachanilla,Tacos,31.874737,-116.627987,1,4.3,Ave. 20 de Noviembre,24/7
+82,Restaurant El Redil,Mexicana,31.888491,-116.690796,1,4.4,Carretera Tijuana-Ensenada,Mo-Su 08:00-22:00
+83,Restaurant Ophelia,Mexicana,31.887236,-116.689053,1,4.8,Carretera Tijuana-Ensenada,Mo-Su 12:00-22:00
+84,Restaurant Stella,Mexicana,31.886901,-116.688689,1,4.3,Carretera Tijuana-Ensenada,Mo-Su 13:00-22:00
+85,Loncheria Lalo,Mexicana,31.886887,-116.687695,1,4.6,Carretera Tijuana-Ensenada,Mo-Su 07:00-16:00
+86,Restaurant Belios Cocina de Autor,Mexicana,31.882902,-116.685336,1,4.7,Carretera Tijuana-Ensenada,24/7
+87,Tacos QK,Tacos,31.851266,-116.595129,1,4.7,delante,10:00 - 22:00
+88,La Chev,Cafetería,31.870142,-116.623054,1,4.4,Avenida Ruiz,10:00 - 22:00
+89,La Hoguera,Mexicana,31.871828,-116.617661,1,4.1,Calle once (11th),10:00 - 22:00
+90,McDonald's,Hamburguesas,31.856094,-116.605267,1,4.7,"Zona Urbana, Ensenada, B.C.",Mo-Su 07:01-23:00
+91,Thrifty,Mexicana,31.857169,-116.619413,1,4.4,Blvd. Lazaro Cardenas,10:00 - 22:00
+92,KFC,Mexicana,31.860801,-116.606854,1,4.5,Reforma,Mo-Su 10:00-22:00
+93,Burger King,Hamburguesas,31.821322,-116.601877,1,4.4,Dr Pedro Loyola,Mo-Su 09:00-21:00
+94,Pizza Stuff,Pizza,31.858174,-116.605617,1,4.3,Ave. Reforma,10:00 - 22:00
+95,Negretes Restaurante,Mexicana,31.833946,-116.606032,1,4.4,Dr. Pedro Loyola 322,Tu-Su 08:00-17:00
+96,San Angel,Mexicana,31.868345,-116.617451,1,4.8,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+97,Cañitas Estillo,Mexicana,31.896085,-116.699559,1,4.8,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+98,Ochentos Pizza,Pizza,31.842098,-116.601741,2,4.4,Av Topacio 500,10:00 - 22:00
+99,La Maria Cafe,Cafetería,31.860211,-116.616009,1,4.2,Calle Segunda 180,Mo-Su 07:00-23:00
+100,La Guerrerense - Food Cart,Mexicana,31.861444,-116.623183,1,4.2,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+101,Mariscos El Guero,Mariscos,31.86055,-116.623515,3,4.4,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+102,Tacos Marco Antonio,Tacos,31.861723,-116.610093,1,4.6,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+103,Tacos Castillo,Tacos,31.864666,-116.618435,1,4.2,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+104,La Flor de las cabalaza,Cafetería,31.863553,-116.655396,2,4.5,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+105,Starbucks,Cafetería,31.861598,-116.626329,1,4.4,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+106,Tortas La Doña,Mexicana,31.849722,-116.605635,1,4.1,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+107,La Van Chill Food,Hamburguesas,31.866132,-116.59697,1,4.3,Avenida Pípila 666,12:00-22:00
+108,La Avioneta,Mexicana,31.863683,-116.608722,1,4.3,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+109,El Chopipo,Mexicana,31.85617,-116.603264,1,4.8,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+110,Barra d'Cafe,Cafetería,31.86792,-116.622923,1,4.1,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+111,Tacos Fenix,Tacos,31.863392,-116.615002,1,4.8,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+112,Costco Food Court,Pizza,31.817769,-116.597513,2,4.5,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+113,Pockets,Mexicana,31.819165,-116.60027,1,4.8,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+114,Naroki Caffe,Cafetería,31.828556,-116.600048,1,4.2,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+115,Pizza Planet,Pizza,31.828708,-116.600024,1,4.5,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+116,InterOne,Cafetería,31.827521,-116.597108,2,4.7,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+117,Tacos de Pescado Bam-Bam,Tacos,31.866826,-116.626456,1,4.3,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+118,Cafetería Petra,Cafetería,31.870502,-116.626595,2,4.7,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+119,Sunset Coffee Roasters,Cafetería,31.874898,-116.621913,2,4.4,Avenida Ruíz 1220,Mo-Su 07:00-22:00
+120,BREWma Craft Café,Cafetería,31.890325,-116.692019,1,4.3,Calle Colinas Riverside 450,Mo-Su 07:00-22:00
+121,Breve Café,Cafetería,31.865624,-116.628534,1,4.6,Calle Segunda 380,Mo-Su 08:00-20:00
+122,Hogaza Hogaza,Cafetería,31.860354,-116.621507,2,4.3,Calle Primera 1090-12,Mo-Su 07:30-21:00
+123,La Cevicheria Oyster Bar,Mariscos,31.862199,-116.623156,3,4.7,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+124,La Guerrerense - Sit down,Mexicana,31.86139,-116.62288,1,4.8,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+125,Billy Blanco,Mexicana,31.860111,-116.613605,1,4.2,"Zona Urbana, Ensenada, B.C.",Fr-We 09:00-21:00
+126,Baja Burguer,Mexicana,31.876746,-116.626817,1,4.7,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+127,El Mesón de Ensenada,Mariscos,31.861083,-116.622998,2,4.7,Primera 914,"Mo-Tu 08:30-15:30, We-Su 07:30-22:30"
+128,Camorra Pizza,Pizza,31.862481,-116.623599,2,4.5,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+129,PLA-PUEBLO-ANTIGUO,Mexicana,31.863112,-116.630029,1,4.3,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+130,D’volada Cafe & Smoothies Plaza Mare,Cafetería,31.80753,-116.595492,1,4.3,Avenida Ebano,10:00 - 22:00
+131,Mahi-Mahi,Mariscos,31.863757,-116.630152,2,4.3,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+132,Gepetos,Pizza,31.861647,-116.62647,2,4.6,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+133,Las Cazuelas,Mexicana,31.849529,-116.613456,1,4.9,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+134,Hamburguesas,Hamburguesas,31.876824,-116.62133,2,4.3,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+135,Cantinera Terraza & Grill,Mexicana,31.833866,-116.600843,1,4.9,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+136,Vips,Mexicana,31.821418,-116.599258,1,4.4,"Zona Urbana, Ensenada, B.C.",Mo-Su 07:00-22:00
+137,Saigon Vietnamese Gourmet,Mexicana,31.819178,-116.599481,1,4.9,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+138,Estación 1,Cafetería,31.908457,-116.695987,1,4.1,"Zona Urbana, Ensenada, B.C.",Mo-Fr 06:30-18:00; Sa 07:00-17:00; Su 08:00-15:00
+139,Cafe Arabiga,Cafetería,31.862293,-116.621009,1,4.1,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+140,Zu Taza,Cafetería,31.861971,-116.621129,2,4.6,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+141,Hollen Bollen,Cafetería,31.871377,-116.62652,2,4.4,"Zona Urbana, Ensenada, B.C.",Mo-Sa 08:00-20:00
+142,La Holandesa,Mexicana,31.866144,-116.627683,1,4.5,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+143,El Buen Provecho,Mexicana,31.863546,-116.628128,1,4.7,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+144,Little Caesars,Pizza,31.823099,-116.599541,2,4.2,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+145,Applebee's,Mexicana,31.820647,-116.59916,1,4.8,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+146,Cafe Cimarron,Cafetería,31.876628,-116.606906,1,4.6,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+147,Birrieria La Guadalajara,Tacos,31.862644,-116.625157,1,4.4,"Zona Urbana, Ensenada, B.C.",Mo-Sa 07:00-20:00
+148,La Chochinita,Japonesa,31.864317,-116.629583,2,4.1,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+149,La Casa Antigua,Cafetería,31.865724,-116.629373,2,4.3,"Zona Urbana, Ensenada, B.C.",Mo-Sa 07:00-10:00
+150,Wings Army,Mexicana,31.8644,-116.62903,1,4.6,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+151,Alfonso's Pizza,Pizza,31.861417,-116.626184,2,4.5,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+152,Villa Adelina Cafe Bistro,Cafetería,31.870711,-116.623695,1,4.4,Calle Octava 429,07:00-23:00
+153,Protein Kitchen,Mexicana,31.874495,-116.627166,1,4.7,"Zona Urbana, Ensenada, B.C.",Mo-Su 10:00-22:00
+154,Tacos El Paisa,Tacos,31.87516,-116.627913,1,4.2,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+155,La Cocina de Lupita,Mexicana,31.87574,-116.617102,1,4.7,Riveroll,10:00 - 22:00
+156,Hacienda el Corralito,Mexicana,31.886251,-116.686676,1,4.8,"Zona Urbana, Ensenada, B.C.",Th-Tu 08:00-22:00
+157,Tacos El Trailero,Tacos,31.891706,-116.69369,1,4.2,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+158,El Flamazo,Tacos,31.891957,-116.693966,1,4.4,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+159,El Comedor de Pueblo,Mexicana,31.827909,-116.599363,1,4.6,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+160,Happy Burrito,Hamburguesas,31.908902,-116.69533,1,4.4,"Zona Urbana, Ensenada, B.C.",Mo-Su 07:00-17:00
+161,Cafe,Cafetería,31.867001,-116.627924,1,4.5,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+162,Healthy Food,Mexicana,31.866952,-116.627971,1,4.4,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+163,Cafeteria,Cafetería,31.863582,-116.666703,2,4.8,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+164,El Pollo Feliz,Mexicana,31.826045,-116.599503,1,4.5,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+165,Tortas La Pasadita,Mexicana,31.828113,-116.592644,1,4.3,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+166,Birrieria La Original,Mexicana,31.827432,-116.597954,1,4.8,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+167,Lucky Irish Beergarden,Mexicana,31.864969,-116.669601,1,4.4,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+168,Krausen,Mexicana,31.864791,-116.669373,1,4.7,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+169,El Restaurante en Punta Morro,Mexicana,31.863315,-116.669289,1,4.4,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+170,Plaza Contenedores,Mexicana,31.840602,-116.612107,1,4.2,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+171,Los Arcos,Mariscos,31.840409,-116.610696,2,4.6,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+172,Los Carbones,Tacos,31.850107,-116.612509,1,4.3,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+173,Deli Loop,Cafetería,31.850312,-116.614572,2,4.5,Boulevard Costero Gral. Lázaro Cárdenas 1971,Mo-Su 06:00-23:00
+174,Tutidonas,Mexicana,31.849438,-116.613836,1,4.7,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
+175,El Rey Sol,Mexicana,31.861007,-116.622196,1,4.3,"Zona Urbana, Ensenada, B.C.",10:00 - 22:00
